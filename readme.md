@@ -82,7 +82,7 @@ from scipy.optimize import least_squares
 
 
 ```python
-# How many towers. All towers recieve the transmission.
+# How many towers. All towers receive the transmission.
 num_towers = 4
 
 # Metre length of a square containing the transmitting
